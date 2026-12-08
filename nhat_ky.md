@@ -7,6 +7,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 | 1 | A | cbafa86 | Auto | src/filters.js | tests 14, pass 7, fail 7 | Giữ | Diff chỉ thêm thân hàm filterByStatus ở src/filters.js; 3 test phần A và 4 test cũ qua; thử ' Done ' ra T3, null/số/undefined trả mảng mới đủ 6 việc, done='false'/1 tính là chưa xong. |
 | 2 | B | 082cd9a | Auto | src/report.js | tests 14, pass 9, fail 5 | Giữ | Diff chỉ sửa src/report.js (dùng todayLocal của src/filters.js); 2 test phần B, 3 test phần A và 4 test cũ qua; thử now không hợp lệ ném đúng lỗi 'Thời điểm không hợp lệ', 00:30 ngày 08/12 ra { Nam: 2, Linh: 1, 'Chưa giao': 1 }, không có việc quá hạn ra {}. |
 | 3 | C | 37823ee | Auto | src/tasks.js | tests 14, pass 12, fail 2 | Giữ | Diff chỉ thêm thân hàm renameTask ở src/tasks.js; 3 test phần C, phần A, B và test cũ qua (12/14); thử chuỗi toàn dấu cách, số 123, >60 ký tự, đúng 60 ký tự có khoảng trắng hai đầu, và id không tồn tại đều đúng quy tắc, không đổi danh sách gốc. |
+| - | D | 032b916 | Không dùng agent | src/tabs.js | tests 14, pass 14, fail 0 | Giữ | Hoàn thiện renderTabs trong src/tabs.js (dùng filterByStatus của src/filters.js); 14/14 test qua; kiểm tra thêm ' ACTIVE ', null và 'other' đều chọn đúng thẻ. |
 
 ## Yêu cầu đã gửi
 
